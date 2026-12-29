@@ -1,10 +1,10 @@
+import { expect, test } from 'bun:test';
 import { mkdtemp, realpath, rm, symlink, writeFile } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 
-import { expect, test } from 'bun:test';
-
 import { CAPABILITIES } from '../capabilities/index.js';
+
 import { createCliProvider } from './createCliProvider.js';
 import { runAsync } from './runAsync.js';
 

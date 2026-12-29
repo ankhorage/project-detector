@@ -2,13 +2,15 @@ import type { Dirent } from 'node:fs';
 import { opendir, realpath, stat } from 'node:fs/promises';
 import path from 'node:path';
 
-import { toPortablePath } from '@ankhorage/utility/node/path';
 import { minimatch } from 'minimatch';
+
+import { toPortablePath } from '@ankhorage/utility/node/path';
 
 import type { ProjectDiagnostic } from '../../../../types/detection.js';
 import type { ProjectInspectionOptions, ProjectSnapshot } from '../../../../types/inspection.js';
 import { defaultExcludedDirectories, defaultManifestNames } from '../../constants/scanPolicy.js';
 import { hasBlockingDiagnostics } from '../../domain/hasBlockingDiagnostics.js';
+
 import { readManifestAsync } from './readManifestAsync.js';
 
 /*** Collect bounded inspection evidence while pruning dependencies and never following directory symlinks. */
@@ -59,28 +61,28 @@ export async function readSnapshotAsync(
 // Mutation is contained in the I/O adapter's scan budget/collectors to avoid quadratic copying
 // of up to maxEntries results. No caller-owned state or core domain value is mutated.
 interface ScanState {
-  count: number;
   bytes: number;
+  readonly contents: Map<string, string>;
+  count: number;
+  readonly diagnostics: ProjectDiagnostic[];
   readonly directories: string[];
   readonly files: string[];
-  readonly contents: Map<string, string>;
-  readonly diagnostics: ProjectDiagnostic[];
 }
 
 interface ScanContext {
-  readonly root: string;
-  readonly options: ProjectInspectionOptions;
+  readonly excluded: ReadonlySet<string>;
+  readonly excludedFiles: readonly string[];
+  readonly excludedPaths: readonly string[];
   readonly limits: {
     readonly maxDepth: number;
     readonly maxEntries: number;
     readonly maxManifestBytes: number;
     readonly maxTotalManifestBytes: number;
   };
-  readonly state: ScanState;
-  readonly excluded: ReadonlySet<string>;
-  readonly excludedPaths: readonly string[];
-  readonly excludedFiles: readonly string[];
   readonly manifests: ReadonlySet<string>;
+  readonly options: ProjectInspectionOptions;
+  readonly root: string;
+  readonly state: ScanState;
 }
 
 /*** Stream a directory with a global entry budget; return explicit diagnostics for partial scans. */

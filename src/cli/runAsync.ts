@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 import type { ProjectDetectorCliContext } from '../types/cli.js';
+
 import { inspect } from './commands/inspect.js';
 
 /***

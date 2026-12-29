@@ -1,25 +1,37 @@
 {
   "name": "@ankhorage/project-detector",
   "version": "0.3.6",
+  "ankhorage": {
+    "renovateSyncProtocol": 1
+  },
+  "description": "Extensible, evidence-based project detection and safe filesystem inspection for standalone tools.",
+  "keywords": [
+    "ankhorage",
+    "cli",
+    "package-manager",
+    "polyglot",
+    "project-detection",
+    "typescript",
+    "workspace"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/ankhorage/project-detector#readme",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/ankhorage/project-detector.git"
   },
-  "dependencies": {
-    "minimatch": "^10.2.6",
-    "yaml": "^2.9.1"
+  "bugs": {
+    "url": "https://github.com/ankhorage/project-detector/issues"
   },
-  "devDependencies": {
-    "@ankhorage/ankh": "^0.13.7",
-    "@ankhorage/capability": "^0.2.3",
-    "@ankhorage/contracts": "^26.17.1",
-    "@ankhorage/devtools": "^2.12.2",
-    "@ankhorage/paradox": "^0.6.1",
-    "@ankhorage/utility": "^1.11.0",
-    "@types/bun": "^1.4.2",
-    "@types/node": "^26.6.11",
-    "typescript": "~6.0.3"
+  "type": "module",
+  "engines": {
+    "node": ">=24"
   },
+  "packageManager": "bun@1.4.5",
+  "publishConfig": {
+    "access": "public"
+  },
+  "sideEffects": false,
   "exports": {
     "./types": {
       "types": "./dist/types/public.d.ts",
@@ -43,6 +55,16 @@
       "import": "./dist/capabilities/index.js"
     }
   },
+  "bin": {
+    "project-detector": "./dist/cli/runAsync.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "examples"
+  ],
   "ankh": {
     "category": "project-detector",
     "provider": "./dist/cli/provider.js",
@@ -64,62 +86,41 @@
       }
     ]
   },
-  "ankhorage": {
-    "renovateSyncProtocol": 1
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "check-types": "tsc --noEmit -p tsconfig.json",
+    "devtools:changeset:create": "ankh devtools changeset create",
+    "devtools:changeset:status": "ankh devtools changeset status",
+    "devtools:changeset:version": "ankh devtools changeset version",
+    "devtools:fallow:check": "ankh devtools fallow check",
+    "devtools:format:apply": "ankh devtools format apply",
+    "devtools:format:check": "ankh devtools format check",
+    "devtools:knip:check": "ankh devtools knip check",
+    "devtools:lint:apply": "ankh devtools lint apply",
+    "devtools:lint:check": "ankh devtools lint check",
+    "docs": "paradox",
+    "prepack": "bun run build",
+    "test": "bun test src",
+    "typecheck": "bun run check-types"
   },
-  "bin": {
-    "project-detector": "./dist/cli/runAsync.js"
+  "dependencies": {
+    "@ankhorage/capability": "^0.2.3",
+    "@ankhorage/contracts": "^26.17.1",
+    "@ankhorage/utility": "^1.11.0",
+    "minimatch": "^10.2.6",
+    "yaml": "^2.9.1"
   },
-  "bugs": {
-    "url": "https://github.com/ankhorage/project-detector/issues"
-  },
-  "description": "Extensible, evidence-based project detection and safe filesystem inspection for standalone tools.",
-  "engines": {
-    "node": ">=24"
-  },
-  "files": [
-    "dist",
-    "README.md",
-    "LICENSE",
-    "CHANGELOG.md",
-    "examples"
-  ],
-  "homepage": "https://github.com/ankhorage/project-detector#readme",
-  "keywords": [
-    "ankhorage",
-    "cli",
-    "package-manager",
-    "polyglot",
-    "project-detection",
-    "typescript",
-    "workspace"
-  ],
-  "license": "MIT",
-  "packageManager": "bun@1.4.2",
   "peerDependenciesMeta": {
     "@ankhorage/ankh": {
       "optional": true
     }
   },
-  "publishConfig": {
-    "access": "public"
-  },
-  "scripts": {
-    "build": "tsc -p tsconfig.build.json",
-    "check-types": "tsc --noEmit -p tsconfig.json",
-    "typecheck": "bun run check-types",
-    "test": "bun test src",
-    "docs": "paradox",
-    "changeset": "ankhorage-changeset",
-    "prepack": "bun run build",
-    "lint": "ankhorage-eslint . --max-warnings=0",
-    "lint:fix": "ankhorage-eslint . --fix --max-warnings=0",
-    "format": "ankhorage-prettier --write .",
-    "format:check": "ankhorage-prettier --check .",
-    "knip:check": "ankhorage-knip",
-    "changeset:status": "ankhorage-changeset status --since=origin/main",
-    "version-packages": "ankhorage-changeset version"
-  },
-  "sideEffects": false,
-  "type": "module"
+  "devDependencies": {
+    "@ankhorage/ankh": "^0.13.7",
+    "@ankhorage/devtools": "^4.0.40",
+    "@ankhorage/paradox": "^0.6.1",
+    "@types/bun": "^1.4.5",
+    "@types/node": "^26.6.11",
+    "typescript": "~6.0.3"
+  }
 }
