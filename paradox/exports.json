@@ -13,7 +13,10 @@
       "line": 46,
       "column": 1
     },
-    "exportPaths": ["src/nodeProjectDetector.ts", "src/projectDetector.ts"],
+    "exportPaths": [
+      "src/nodeProjectDetector.ts",
+      "src/projectDetector.ts"
+    ],
     "relatedSymbols": [],
     "signatures": [],
     "members": [
@@ -34,7 +37,7 @@
       {
         "name": "kind",
         "kind": "property",
-        "type": "\"language\" | \"framework\" | \"runtime\" | \"package-manager\" | \"build-tool\" | \"manifest\"",
+        "type": "\"build-tool\" | \"framework\" | \"language\" | \"manifest\" | \"package-manager\" | \"runtime\"",
         "required": true,
         "description": null
       },
@@ -69,7 +72,10 @@
       "line": 50,
       "column": 1
     },
-    "exportPaths": ["src/nodeProjectDetector.ts", "src/projectDetector.ts"],
+    "exportPaths": [
+      "src/nodeProjectDetector.ts",
+      "src/projectDetector.ts"
+    ],
     "relatedSymbols": [],
     "signatures": [],
     "members": [
@@ -118,7 +124,10 @@
       "line": 18,
       "column": 1
     },
-    "exportPaths": ["src/nodeProjectDetector.ts", "src/projectDetector.ts"],
+    "exportPaths": [
+      "src/nodeProjectDetector.ts",
+      "src/projectDetector.ts"
+    ],
     "relatedSymbols": [],
     "signatures": [],
     "members": [
@@ -132,7 +141,7 @@
       {
         "name": "kind",
         "kind": "property",
-        "type": "\"language\" | \"framework\" | \"runtime\" | \"package-manager\" | \"build-tool\" | \"manifest\"",
+        "type": "\"build-tool\" | \"framework\" | \"language\" | \"manifest\" | \"package-manager\" | \"runtime\"",
         "required": true,
         "description": null
       },
@@ -167,8 +176,14 @@
       "line": 24,
       "column": 1
     },
-    "exportPaths": ["src/projectDetector.ts"],
-    "relatedSymbols": ["ProjectDetection", "ProjectDetectionInput", "ProjectDetectionOptions"],
+    "exportPaths": [
+      "src/projectDetector.ts"
+    ],
+    "relatedSymbols": [
+      "ProjectDetection",
+      "ProjectDetectionInput",
+      "ProjectDetectionOptions"
+    ],
     "signatures": [
       {
         "label": "(input: ProjectDetectionInput, options?: ProjectDetectionOptions) => ProjectDetection",
@@ -207,8 +222,13 @@
       "line": 32,
       "column": 1
     },
-    "exportPaths": ["src/nodeProjectDetector.ts", "src/projectDetector.ts"],
-    "relatedSymbols": ["ProjectDetection"],
+    "exportPaths": [
+      "src/nodeProjectDetector.ts",
+      "src/projectDetector.ts"
+    ],
+    "relatedSymbols": [
+      "ProjectDetection"
+    ],
     "signatures": [],
     "members": [
       {
@@ -256,7 +276,10 @@
       "line": 39,
       "column": 1
     },
-    "exportPaths": ["src/nodeProjectDetector.ts", "src/projectDetector.ts"],
+    "exportPaths": [
+      "src/nodeProjectDetector.ts",
+      "src/projectDetector.ts"
+    ],
     "relatedSymbols": [],
     "signatures": [],
     "members": [
@@ -305,8 +328,13 @@
       "line": 31,
       "column": 1
     },
-    "exportPaths": ["src/nodeProjectDetector.ts"],
-    "relatedSymbols": ["ProjectInspection", "ProjectInspectionOptions"],
+    "exportPaths": [
+      "src/nodeProjectDetector.ts"
+    ],
+    "relatedSymbols": [
+      "ProjectInspection",
+      "ProjectInspectionOptions"
+    ],
     "signatures": [
       {
         "label": "(path: string, options?: ProjectInspectionOptions) => Promise<ProjectInspection>",
@@ -345,8 +373,14 @@
       "line": 20,
       "column": 1
     },
-    "exportPaths": ["src/nodeProjectDetector.ts"],
-    "relatedSymbols": ["ProjectInspection", "ProjectInspectionOptions", "ProjectInspectionPort"],
+    "exportPaths": [
+      "src/nodeProjectDetector.ts"
+    ],
+    "relatedSymbols": [
+      "ProjectInspection",
+      "ProjectInspectionOptions",
+      "ProjectInspectionPort"
+    ],
     "signatures": [
       {
         "label": "(path: string, port: ProjectInspectionPort, options?: ProjectInspectionOptions) => Promise<ProjectInspection>",
@@ -391,7 +425,10 @@
       "line": 1,
       "column": 1
     },
-    "exportPaths": ["src/nodeProjectDetector.ts", "src/projectDetector.ts"],
+    "exportPaths": [
+      "src/nodeProjectDetector.ts",
+      "src/projectDetector.ts"
+    ],
     "relatedSymbols": [],
     "signatures": [],
     "members": [],
@@ -411,8 +448,15 @@
       "line": 57,
       "column": 1
     },
-    "exportPaths": ["src/nodeProjectDetector.ts", "src/projectDetector.ts"],
-    "relatedSymbols": ["AttributedFinding", "DetectedLanguage", "ProjectDiagnostic"],
+    "exportPaths": [
+      "src/nodeProjectDetector.ts",
+      "src/projectDetector.ts"
+    ],
+    "relatedSymbols": [
+      "AttributedFinding",
+      "DetectedLanguage",
+      "ProjectDiagnostic"
+    ],
     "signatures": [],
     "members": [
       {
@@ -474,7 +518,10 @@
       "line": 5,
       "column": 1
     },
-    "exportPaths": ["src/nodeProjectDetector.ts", "src/projectDetector.ts"],
+    "exportPaths": [
+      "src/nodeProjectDetector.ts",
+      "src/projectDetector.ts"
+    ],
     "relatedSymbols": [],
     "signatures": [],
     "members": [
@@ -551,8 +598,13 @@
       "line": 33,
       "column": 1
     },
-    "exportPaths": ["src/nodeProjectDetector.ts", "src/projectDetector.ts"],
-    "relatedSymbols": ["ProjectDetector"],
+    "exportPaths": [
+      "src/nodeProjectDetector.ts",
+      "src/projectDetector.ts"
+    ],
+    "relatedSymbols": [
+      "ProjectDetector"
+    ],
     "signatures": [],
     "members": [
       {
@@ -579,8 +631,14 @@
       "line": 27,
       "column": 1
     },
-    "exportPaths": ["src/nodeProjectDetector.ts", "src/projectDetector.ts"],
-    "relatedSymbols": ["DetectionFinding", "ProjectDetectionInput"],
+    "exportPaths": [
+      "src/nodeProjectDetector.ts",
+      "src/projectDetector.ts"
+    ],
+    "relatedSymbols": [
+      "DetectionFinding",
+      "ProjectDetectionInput"
+    ],
     "signatures": [],
     "members": [
       {
@@ -614,7 +672,10 @@
       "line": 1,
       "column": 1
     },
-    "exportPaths": ["src/nodeProjectDetector.ts", "src/projectDetector.ts"],
+    "exportPaths": [
+      "src/nodeProjectDetector.ts",
+      "src/projectDetector.ts"
+    ],
     "relatedSymbols": [],
     "signatures": [],
     "members": [
@@ -656,7 +717,10 @@
       "line": 38,
       "column": 1
     },
-    "exportPaths": ["src/nodeProjectDetector.ts", "src/projectDetector.ts"],
+    "exportPaths": [
+      "src/nodeProjectDetector.ts",
+      "src/projectDetector.ts"
+    ],
     "relatedSymbols": [],
     "signatures": [],
     "members": [
@@ -684,7 +748,7 @@
       {
         "name": "severity",
         "kind": "property",
-        "type": "\"warning\" | \"error\"",
+        "type": "\"error\" | \"warning\"",
         "required": false,
         "description": null
       }
@@ -705,7 +769,10 @@
       "line": 46,
       "column": 1
     },
-    "exportPaths": ["src/nodeProjectDetector.ts", "src/projectDetector.ts"],
+    "exportPaths": [
+      "src/nodeProjectDetector.ts",
+      "src/projectDetector.ts"
+    ],
     "relatedSymbols": [
       "InspectedPackage",
       "InspectedWorkspace",
@@ -794,8 +861,13 @@
       "line": 3,
       "column": 1
     },
-    "exportPaths": ["src/nodeProjectDetector.ts", "src/projectDetector.ts"],
-    "relatedSymbols": ["ProjectDetector"],
+    "exportPaths": [
+      "src/nodeProjectDetector.ts",
+      "src/projectDetector.ts"
+    ],
+    "relatedSymbols": [
+      "ProjectDetector"
+    ],
     "signatures": [],
     "members": [
       {
@@ -885,8 +957,14 @@
       "line": 28,
       "column": 1
     },
-    "exportPaths": ["src/nodeProjectDetector.ts", "src/projectDetector.ts"],
-    "relatedSymbols": ["ProjectInspectionOptions", "ProjectSnapshot"],
+    "exportPaths": [
+      "src/nodeProjectDetector.ts",
+      "src/projectDetector.ts"
+    ],
+    "relatedSymbols": [
+      "ProjectInspectionOptions",
+      "ProjectSnapshot"
+    ],
     "signatures": [],
     "members": [
       {
@@ -913,8 +991,13 @@
       "line": 19,
       "column": 1
     },
-    "exportPaths": ["src/nodeProjectDetector.ts", "src/projectDetector.ts"],
-    "relatedSymbols": ["ProjectDiagnostic"],
+    "exportPaths": [
+      "src/nodeProjectDetector.ts",
+      "src/projectDetector.ts"
+    ],
+    "relatedSymbols": [
+      "ProjectDiagnostic"
+    ],
     "signatures": [],
     "members": [
       {
@@ -976,7 +1059,10 @@
       "line": 3,
       "column": 1
     },
-    "exportPaths": ["src/nodeProjectDetector.ts", "src/projectDetector.ts"],
+    "exportPaths": [
+      "src/nodeProjectDetector.ts",
+      "src/projectDetector.ts"
+    ],
     "relatedSymbols": [],
     "signatures": [],
     "members": [],

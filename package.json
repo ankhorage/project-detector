@@ -1,6 +1,6 @@
 {
   "name": "@ankhorage/project-detector",
-  "version": "0.3.6",
+  "version": "0.3.7",
   "ankhorage": {
     "renovateSyncProtocol": 1
   },

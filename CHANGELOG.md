@@ -1,5 +1,13 @@
 # @ankhorage/project-detector
 
+## 0.3.7
+
+### Patch Changes
+
+- 96e94ab: Declare the runtime imports `@ankhorage/capability`, `@ankhorage/contracts` and `@ankhorage/utility` as dependencies so the published package installs standalone.
+- 0494803: Keep inspection complete for large `ankh.config.json` files. The file is still reported as a manifest, but its unused content is no longer read by default; detectors that need it can request it through `manifestNames`.
+- a5a8e02: Prune `ios`, `android`, and `Pods` directories during inspection to avoid traversing generated native projects and CocoaPods dependencies.
+
 ## 0.3.6
 
 ### Patch Changes

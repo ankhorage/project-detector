@@ -8,13 +8,13 @@ Source: `src/types/detection.ts:46:1`
 
 ### Members
 
-| Name       | Kind     | Type                                                                                        | Required | Description |
-| ---------- | -------- | ------------------------------------------------------------------------------------------- | -------- | ----------- |
-| detectorId | property | `string`                                                                                    | yes      |             |
-| evidence   | property | `string`                                                                                    | yes      |             |
-| kind       | property | `"language" \| "framework" \| "runtime" \| "package-manager" \| "build-tool" \| "manifest"` | yes      |             |
-| value      | property | `string`                                                                                    | yes      |             |
-| weight     | property | `number`                                                                                    | yes      |             |
+| Name | Kind | Type | Required | Description |
+| --- | --- | --- | --- | --- |
+| detectorId | property | `string` | yes |  |
+| evidence | property | `string` | yes |  |
+| kind | property | `"build-tool" \| "framework" \| "language" \| "manifest" \| "package-manager" \| "runtime"` | yes |  |
+| value | property | `string` | yes |  |
+| weight | property | `number` | yes |  |
 
 ## DetectedLanguage
 
@@ -24,12 +24,12 @@ Source: `src/types/detection.ts:50:1`
 
 ### Members
 
-| Name        | Kind     | Type                | Required | Description |
-| ----------- | -------- | ------------------- | -------- | ----------- |
-| evidence    | property | `readonly string[]` | yes      |             |
-| id          | property | `string`            | yes      |             |
-| score       | property | `number`            | yes      |             |
-| sourceRoots | property | `readonly string[]` | yes      |             |
+| Name | Kind | Type | Required | Description |
+| --- | --- | --- | --- | --- |
+| evidence | property | `readonly string[]` | yes |  |
+| id | property | `string` | yes |  |
+| score | property | `number` | yes |  |
+| sourceRoots | property | `readonly string[]` | yes |  |
 
 ## DetectionFinding
 
@@ -39,12 +39,12 @@ Source: `src/types/detection.ts:18:1`
 
 ### Members
 
-| Name     | Kind     | Type                                                                                        | Required | Description |
-| -------- | -------- | ------------------------------------------------------------------------------------------- | -------- | ----------- |
-| evidence | property | `string`                                                                                    | yes      |             |
-| kind     | property | `"language" \| "framework" \| "runtime" \| "package-manager" \| "build-tool" \| "manifest"` | yes      |             |
-| value    | property | `string`                                                                                    | yes      |             |
-| weight   | property | `number`                                                                                    | yes      |             |
+| Name | Kind | Type | Required | Description |
+| --- | --- | --- | --- | --- |
+| evidence | property | `string` | yes |  |
+| kind | property | `"build-tool" \| "framework" \| "language" \| "manifest" \| "package-manager" \| "runtime"` | yes |  |
+| value | property | `string` | yes |  |
+| weight | property | `number` | yes |  |
 
 ## detectProject
 
@@ -77,12 +77,12 @@ Source: `src/types/inspection.ts:32:1`
 
 ### Members
 
-| Name         | Kind     | Type               | Required | Description |
-| ------------ | -------- | ------------------ | -------- | ----------- |
-| detection    | property | `ProjectDetection` | yes      |             |
-| manifestPath | property | `string`           | yes      |             |
-| name         | property | `string`           | no       |             |
-| rootPath     | property | `string`           | yes      |             |
+| Name | Kind | Type | Required | Description |
+| --- | --- | --- | --- | --- |
+| detection | property | `ProjectDetection` | yes |  |
+| manifestPath | property | `string` | yes |  |
+| name | property | `string` | no |  |
+| rootPath | property | `string` | yes |  |
 
 ## InspectedWorkspace
 
@@ -92,12 +92,12 @@ Source: `src/types/inspection.ts:39:1`
 
 ### Members
 
-| Name         | Kind     | Type                | Required | Description |
-| ------------ | -------- | ------------------- | -------- | ----------- |
-| manifestPath | property | `string`            | yes      |             |
-| packagePaths | property | `readonly string[]` | yes      |             |
-| patterns     | property | `readonly string[]` | yes      |             |
-| rootPath     | property | `string`            | yes      |             |
+| Name | Kind | Type | Required | Description |
+| --- | --- | --- | --- | --- |
+| manifestPath | property | `string` | yes |  |
+| packagePaths | property | `readonly string[]` | yes |  |
+| patterns | property | `readonly string[]` | yes |  |
+| rootPath | property | `string` | yes |  |
 
 ## inspectProjectAsync
 
@@ -166,14 +166,14 @@ Source: `src/types/detection.ts:57:1`
 
 ### Members
 
-| Name            | Kind     | Type                           | Required | Description |
-| --------------- | -------- | ------------------------------ | -------- | ----------- |
-| buildTools      | property | `readonly string[]`            | yes      |             |
-| diagnostics     | property | `readonly ProjectDiagnostic[]` | yes      |             |
-| findings        | property | `readonly AttributedFinding[]` | yes      |             |
-| languages       | property | `readonly DetectedLanguage[]`  | yes      |             |
-| packageManagers | property | `readonly string[]`            | yes      |             |
-| traits          | property | `ReadonlySet<string>`          | yes      |             |
+| Name | Kind | Type | Required | Description |
+| --- | --- | --- | --- | --- |
+| buildTools | property | `readonly string[]` | yes |  |
+| diagnostics | property | `readonly ProjectDiagnostic[]` | yes |  |
+| findings | property | `readonly AttributedFinding[]` | yes |  |
+| languages | property | `readonly DetectedLanguage[]` | yes |  |
+| packageManagers | property | `readonly string[]` | yes |  |
+| traits | property | `ReadonlySet<string>` | yes |  |
 
 ## ProjectDetectionInput
 
@@ -183,16 +183,16 @@ Source: `src/types/detection.ts:5:1`
 
 ### Members
 
-| Name                 | Kind     | Type                               | Required | Description |
-| -------------------- | -------- | ---------------------------------- | -------- | ----------- |
-| contents             | property | `ReadonlyMap<string, string>`      | no       |             |
-| dependencies         | property | `Readonly<Record<string, string>>` | no       |             |
-| devDependencies      | property | `Readonly<Record<string, string>>` | no       |             |
-| engines              | property | `Readonly<Record<string, string>>` | no       |             |
-| files                | property | `readonly string[]`                | no       |             |
-| optionalDependencies | property | `Readonly<Record<string, string>>` | no       |             |
-| packageManager       | property | `string`                           | no       |             |
-| peerDependencies     | property | `Readonly<Record<string, string>>` | no       |             |
+| Name | Kind | Type | Required | Description |
+| --- | --- | --- | --- | --- |
+| contents | property | `ReadonlyMap<string, string>` | no |  |
+| dependencies | property | `Readonly<Record<string, string>>` | no |  |
+| devDependencies | property | `Readonly<Record<string, string>>` | no |  |
+| engines | property | `Readonly<Record<string, string>>` | no |  |
+| files | property | `readonly string[]` | no |  |
+| optionalDependencies | property | `Readonly<Record<string, string>>` | no |  |
+| packageManager | property | `string` | no |  |
+| peerDependencies | property | `Readonly<Record<string, string>>` | no |  |
 
 ## ProjectDetectionOptions
 
@@ -202,9 +202,9 @@ Source: `src/types/detection.ts:33:1`
 
 ### Members
 
-| Name      | Kind     | Type                         | Required | Description |
-| --------- | -------- | ---------------------------- | -------- | ----------- |
-| detectors | property | `readonly ProjectDetector[]` | no       |             |
+| Name | Kind | Type | Required | Description |
+| --- | --- | --- | --- | --- |
+| detectors | property | `readonly ProjectDetector[]` | no |  |
 
 ## ProjectDetector
 
@@ -214,10 +214,10 @@ Source: `src/types/detection.ts:27:1`
 
 ### Members
 
-| Name   | Kind     | Type                                                            | Required | Description |
-| ------ | -------- | --------------------------------------------------------------- | -------- | ----------- |
-| detect | property | `(input: ProjectDetectionInput) => readonly DetectionFinding[]` | yes      |             |
-| id     | property | `string`                                                        | yes      |             |
+| Name | Kind | Type | Required | Description |
+| --- | --- | --- | --- | --- |
+| detect | property | `(input: ProjectDetectionInput) => readonly DetectionFinding[]` | yes |  |
+| id | property | `string` | yes |  |
 
 ## ProjectDetectorCliContext
 
@@ -227,11 +227,11 @@ Source: `src/types/cli.ts:1:1`
 
 ### Members
 
-| Name        | Kind     | Type                     | Required | Description |
-| ----------- | -------- | ------------------------ | -------- | ----------- |
-| cwd         | property | `string`                 | yes      |             |
-| writeStderr | property | `(text: string) => void` | yes      |             |
-| writeStdout | property | `(text: string) => void` | yes      |             |
+| Name | Kind | Type | Required | Description |
+| --- | --- | --- | --- | --- |
+| cwd | property | `string` | yes |  |
+| writeStderr | property | `(text: string) => void` | yes |  |
+| writeStdout | property | `(text: string) => void` | yes |  |
 
 ## ProjectDiagnostic
 
@@ -241,12 +241,12 @@ Source: `src/types/detection.ts:38:1`
 
 ### Members
 
-| Name     | Kind     | Type                   | Required | Description |
-| -------- | -------- | ---------------------- | -------- | ----------- |
-| code     | property | `string`               | yes      |             |
-| message  | property | `string`               | yes      |             |
-| path     | property | `string`               | no       |             |
-| severity | property | `"warning" \| "error"` | no       |             |
+| Name | Kind | Type | Required | Description |
+| --- | --- | --- | --- | --- |
+| code | property | `string` | yes |  |
+| message | property | `string` | yes |  |
+| path | property | `string` | no |  |
+| severity | property | `"error" \| "warning"` | no |  |
 
 ## ProjectInspection
 
@@ -256,17 +256,17 @@ Source: `src/types/inspection.ts:46:1`
 
 ### Members
 
-| Name        | Kind     | Type                            | Required | Description |
-| ----------- | -------- | ------------------------------- | -------- | ----------- |
-| complete    | property | `boolean`                       | yes      |             |
-| detection   | property | `ProjectDetection`              | yes      |             |
-| diagnostics | property | `readonly ProjectDiagnostic[]`  | yes      |             |
-| directories | property | `readonly string[]`             | yes      |             |
-| files       | property | `readonly string[]`             | yes      |             |
-| manifests   | property | `readonly string[]`             | yes      |             |
-| packages    | property | `readonly InspectedPackage[]`   | yes      |             |
-| rootPath    | property | `string`                        | yes      |             |
-| workspaces  | property | `readonly InspectedWorkspace[]` | yes      |             |
+| Name | Kind | Type | Required | Description |
+| --- | --- | --- | --- | --- |
+| complete | property | `boolean` | yes |  |
+| detection | property | `ProjectDetection` | yes |  |
+| diagnostics | property | `readonly ProjectDiagnostic[]` | yes |  |
+| directories | property | `readonly string[]` | yes |  |
+| files | property | `readonly string[]` | yes |  |
+| manifests | property | `readonly string[]` | yes |  |
+| packages | property | `readonly InspectedPackage[]` | yes |  |
+| rootPath | property | `string` | yes |  |
+| workspaces | property | `readonly InspectedWorkspace[]` | yes |  |
 
 ## ProjectInspectionOptions
 
@@ -276,18 +276,18 @@ Source: `src/types/inspection.ts:3:1`
 
 ### Members
 
-| Name                  | Kind     | Type                         | Required | Description |
-| --------------------- | -------- | ---------------------------- | -------- | ----------- |
-| detectors             | property | `readonly ProjectDetector[]` | no       |             |
-| excludeDirectories    | property | `readonly string[]`          | no       |             |
-| excludeFiles          | property | `readonly string[]`          | no       |             |
-| excludePaths          | property | `readonly string[]`          | no       |             |
-| manifestNames         | property | `readonly string[]`          | no       |             |
-| maxDepth              | property | `number`                     | no       |             |
-| maxEntries            | property | `number`                     | no       |             |
-| maxManifestBytes      | property | `number`                     | no       |             |
-| maxTotalManifestBytes | property | `number`                     | no       |             |
-| signal                | property | `AbortSignal`                | no       |             |
+| Name | Kind | Type | Required | Description |
+| --- | --- | --- | --- | --- |
+| detectors | property | `readonly ProjectDetector[]` | no |  |
+| excludeDirectories | property | `readonly string[]` | no |  |
+| excludeFiles | property | `readonly string[]` | no |  |
+| excludePaths | property | `readonly string[]` | no |  |
+| manifestNames | property | `readonly string[]` | no |  |
+| maxDepth | property | `number` | no |  |
+| maxEntries | property | `number` | no |  |
+| maxManifestBytes | property | `number` | no |  |
+| maxTotalManifestBytes | property | `number` | no |  |
+| signal | property | `AbortSignal` | no |  |
 
 ## ProjectInspectionPort
 
@@ -297,9 +297,9 @@ Source: `src/types/inspection.ts:28:1`
 
 ### Members
 
-| Name      | Kind     | Type                                                                            | Required | Description |
-| --------- | -------- | ------------------------------------------------------------------------------- | -------- | ----------- |
-| readAsync | property | `(path: string, options: ProjectInspectionOptions) => Promise<ProjectSnapshot>` | yes      |             |
+| Name | Kind | Type | Required | Description |
+| --- | --- | --- | --- | --- |
+| readAsync | property | `(path: string, options: ProjectInspectionOptions) => Promise<ProjectSnapshot>` | yes |  |
 
 ## ProjectSnapshot
 
@@ -309,14 +309,14 @@ Source: `src/types/inspection.ts:19:1`
 
 ### Members
 
-| Name        | Kind     | Type                           | Required | Description |
-| ----------- | -------- | ------------------------------ | -------- | ----------- |
-| complete    | property | `boolean`                      | yes      |             |
-| contents    | property | `ReadonlyMap<string, string>`  | yes      |             |
-| diagnostics | property | `readonly ProjectDiagnostic[]` | yes      |             |
-| directories | property | `readonly string[]`            | yes      |             |
-| files       | property | `readonly string[]`            | yes      |             |
-| rootPath    | property | `string`                       | yes      |             |
+| Name | Kind | Type | Required | Description |
+| --- | --- | --- | --- | --- |
+| complete | property | `boolean` | yes |  |
+| contents | property | `ReadonlyMap<string, string>` | yes |  |
+| diagnostics | property | `readonly ProjectDiagnostic[]` | yes |  |
+| directories | property | `readonly string[]` | yes |  |
+| files | property | `readonly string[]` | yes |  |
+| rootPath | property | `string` | yes |  |
 
 ## ProjectTrait
 

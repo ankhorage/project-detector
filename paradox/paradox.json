@@ -18,7 +18,7 @@
     {
       "id": "npm",
       "label": "npm",
-      "value": "v0.3.6",
+      "value": "v0.3.7",
       "color": "cb3837"
     },
     {
@@ -36,14 +36,14 @@
     {
       "id": "eslint",
       "label": "eslint",
-      "value": "checked",
-      "color": "0a7f3f"
+      "value": "configured",
+      "color": "2563eb"
     },
     {
       "id": "prettier",
       "label": "prettier",
-      "value": "checked",
-      "color": "0a7f3f"
+      "value": "configured",
+      "color": "2563eb"
     },
     {
       "id": "build",
@@ -54,8 +54,8 @@
     {
       "id": "tests",
       "label": "tests",
-      "value": "checked",
-      "color": "0a7f3f"
+      "value": "configured",
+      "color": "6f42c1"
     },
     {
       "id": "docs",
@@ -72,12 +72,18 @@
   "exampleCount": 1,
   "findings": [],
   "config": null,
-  "entrypoints": ["src/nodeProjectDetector.ts", "src/projectDetector.ts"],
+  "entrypoints": [
+    "src/nodeProjectDetector.ts",
+    "src/projectDetector.ts"
+  ],
   "modules": [
     {
       "path": "examples/basic-usage/inspect.ts",
       "isEntrypoint": false,
-      "dependencies": ["dist/nodeProjectDetector.d.ts", "dist/projectDetector.d.ts"],
+      "dependencies": [
+        "dist/nodeProjectDetector.d.ts",
+        "dist/projectDetector.d.ts"
+      ],
       "exports": []
     },
     {
@@ -90,19 +96,27 @@
       "path": "paradox.config.ts",
       "isEntrypoint": false,
       "dependencies": [],
-      "exports": ["default"]
+      "exports": [
+        "default"
+      ]
     },
     {
       "path": "src/capabilities/index.test.ts",
       "isEntrypoint": false,
-      "dependencies": ["package.json", "src/capabilities/index.ts", "src/cli/createCliProvider.ts"],
+      "dependencies": [
+        "package.json",
+        "src/capabilities/index.ts",
+        "src/cli/createCliProvider.ts"
+      ],
       "exports": []
     },
     {
       "path": "src/capabilities/index.ts",
       "isEntrypoint": false,
       "dependencies": [],
-      "exports": ["CAPABILITIES"]
+      "exports": [
+        "CAPABILITIES"
+      ]
     },
     {
       "path": "src/cli/commands/inspect.ts",
@@ -111,7 +125,9 @@
         "src/features/inspection/composition/inspectProjectAsync.ts",
         "src/types/cli.ts"
       ],
-      "exports": ["inspect"]
+      "exports": [
+        "inspect"
+      ]
     },
     {
       "path": "src/cli/createCliProvider.ts",
@@ -121,13 +137,20 @@
         "src/cli/commands/inspect.ts",
         "src/cli/runAsync.ts"
       ],
-      "exports": ["createCliProvider"]
+      "exports": [
+        "createCliProvider"
+      ]
     },
     {
       "path": "src/cli/provider.ts",
       "isEntrypoint": false,
-      "dependencies": ["package.json", "src/cli/createCliProvider.ts"],
-      "exports": ["default"]
+      "dependencies": [
+        "package.json",
+        "src/cli/createCliProvider.ts"
+      ],
+      "exports": [
+        "default"
+      ]
     },
     {
       "path": "src/cli/runAsync.test.ts",
@@ -142,13 +165,21 @@
     {
       "path": "src/cli/runAsync.ts",
       "isEntrypoint": false,
-      "dependencies": ["src/cli/commands/inspect.ts", "src/types/cli.ts"],
-      "exports": ["runAsync"]
+      "dependencies": [
+        "src/cli/commands/inspect.ts",
+        "src/types/cli.ts"
+      ],
+      "exports": [
+        "runAsync"
+      ]
     },
     {
       "path": "src/features/detection/application/detectProject.test.ts",
       "isEntrypoint": false,
-      "dependencies": ["src/projectDetector.ts", "src/types/public.ts"],
+      "dependencies": [
+        "src/projectDetector.ts",
+        "src/types/public.ts"
+      ],
       "exports": []
     },
     {
@@ -160,37 +191,61 @@
         "src/features/detection/domain/summarizeDetection.ts",
         "src/types/detection.ts"
       ],
-      "exports": ["detectProject"]
+      "exports": [
+        "detectProject"
+      ]
     },
     {
       "path": "src/features/detection/constants/fileRules.ts",
       "isEntrypoint": false,
-      "dependencies": ["src/types/detection.ts"],
-      "exports": ["languageExtensions", "manifestRules", "sourceRootNames"]
+      "dependencies": [
+        "src/types/detection.ts"
+      ],
+      "exports": [
+        "languageExtensions",
+        "manifestRules",
+        "sourceRootNames"
+      ]
     },
     {
       "path": "src/features/detection/domain/detectFiles.ts",
       "isEntrypoint": false,
-      "dependencies": ["src/features/detection/constants/fileRules.ts", "src/types/detection.ts"],
-      "exports": ["detectFiles"]
+      "dependencies": [
+        "src/features/detection/constants/fileRules.ts",
+        "src/types/detection.ts"
+      ],
+      "exports": [
+        "detectFiles"
+      ]
     },
     {
       "path": "src/features/detection/domain/detectMetadata.ts",
       "isEntrypoint": false,
-      "dependencies": ["src/types/detection.ts"],
-      "exports": ["detectMetadata"]
+      "dependencies": [
+        "src/types/detection.ts"
+      ],
+      "exports": [
+        "detectMetadata"
+      ]
     },
     {
       "path": "src/features/detection/domain/summarizeDetection.ts",
       "isEntrypoint": false,
-      "dependencies": ["src/features/detection/constants/fileRules.ts", "src/types/detection.ts"],
-      "exports": ["summarizeDetection"]
+      "dependencies": [
+        "src/features/detection/constants/fileRules.ts",
+        "src/types/detection.ts"
+      ],
+      "exports": [
+        "summarizeDetection"
+      ]
     },
     {
       "path": "src/features/inspection/adapters/outbound/readManifestAsync.ts",
       "isEntrypoint": false,
       "dependencies": [],
-      "exports": ["readManifestAsync"]
+      "exports": [
+        "readManifestAsync"
+      ]
     },
     {
       "path": "src/features/inspection/adapters/outbound/readSnapshotAsync.ts",
@@ -202,7 +257,9 @@
         "src/types/detection.ts",
         "src/types/inspection.ts"
       ],
-      "exports": ["readSnapshotAsync"]
+      "exports": [
+        "readSnapshotAsync"
+      ]
     },
     {
       "path": "src/features/inspection/application/inspectWithPortAsync.ts",
@@ -216,12 +273,16 @@
         "src/types/detection.ts",
         "src/types/inspection.ts"
       ],
-      "exports": ["inspectWithPortAsync"]
+      "exports": [
+        "inspectWithPortAsync"
+      ]
     },
     {
       "path": "src/features/inspection/composition/inspectProjectAsync.test.ts",
       "isEntrypoint": false,
-      "dependencies": ["src/nodeProjectDetector.ts"],
+      "dependencies": [
+        "src/nodeProjectDetector.ts"
+      ],
       "exports": []
     },
     {
@@ -232,25 +293,44 @@
         "src/features/inspection/application/inspectWithPortAsync.ts",
         "src/types/inspection.ts"
       ],
-      "exports": ["inspectProjectAsync"]
+      "exports": [
+        "inspectProjectAsync"
+      ]
+    },
+    {
+      "path": "src/features/inspection/composition/largeAnkhManifest.test.ts",
+      "isEntrypoint": false,
+      "dependencies": [
+        "src/features/inspection/composition/inspectProjectAsync.ts"
+      ],
+      "exports": []
     },
     {
       "path": "src/features/inspection/composition/manifestLimits.test.ts",
       "isEntrypoint": false,
-      "dependencies": ["src/nodeProjectDetector.ts"],
+      "dependencies": [
+        "src/nodeProjectDetector.ts"
+      ],
       "exports": []
     },
     {
       "path": "src/features/inspection/constants/scanPolicy.ts",
       "isEntrypoint": false,
       "dependencies": [],
-      "exports": ["defaultExcludedDirectories", "defaultManifestNames"]
+      "exports": [
+        "defaultExcludedDirectories",
+        "defaultManifestNames"
+      ]
     },
     {
       "path": "src/features/inspection/domain/hasBlockingDiagnostics.ts",
       "isEntrypoint": false,
-      "dependencies": ["src/types/detection.ts"],
-      "exports": ["hasBlockingDiagnostics"]
+      "dependencies": [
+        "src/types/detection.ts"
+      ],
+      "exports": [
+        "hasBlockingDiagnostics"
+      ]
     },
     {
       "path": "src/features/inspection/domain/inspectWorkspaces.ts",
@@ -260,13 +340,19 @@
         "src/types/detection.ts",
         "src/types/inspection.ts"
       ],
-      "exports": ["inspectWorkspaces"]
+      "exports": [
+        "inspectWorkspaces"
+      ]
     },
     {
       "path": "src/features/inspection/domain/readPackageMetadata.ts",
       "isEntrypoint": false,
-      "dependencies": ["src/types/detection.ts"],
-      "exports": ["readPackageMetadata"]
+      "dependencies": [
+        "src/types/detection.ts"
+      ],
+      "exports": [
+        "readPackageMetadata"
+      ]
     },
     {
       "path": "src/nodeProjectDetector.ts",
@@ -323,7 +409,9 @@
       "path": "src/types/cli.ts",
       "isEntrypoint": false,
       "dependencies": [],
-      "exports": ["ProjectDetectorCliContext"]
+      "exports": [
+        "ProjectDetectorCliContext"
+      ]
     },
     {
       "path": "src/types/detection.ts",
@@ -345,7 +433,9 @@
     {
       "path": "src/types/inspection.ts",
       "isEntrypoint": false,
-      "dependencies": ["src/types/detection.ts"],
+      "dependencies": [
+        "src/types/detection.ts"
+      ],
       "exports": [
         "InspectedPackage",
         "InspectedWorkspace",
@@ -395,7 +485,10 @@
         "line": 46,
         "column": 1
       },
-      "exportPaths": ["src/nodeProjectDetector.ts", "src/projectDetector.ts"],
+      "exportPaths": [
+        "src/nodeProjectDetector.ts",
+        "src/projectDetector.ts"
+      ],
       "relatedSymbols": [],
       "signatures": [],
       "members": [
@@ -416,7 +509,7 @@
         {
           "name": "kind",
           "kind": "property",
-          "type": "\"language\" | \"framework\" | \"runtime\" | \"package-manager\" | \"build-tool\" | \"manifest\"",
+          "type": "\"build-tool\" | \"framework\" | \"language\" | \"manifest\" | \"package-manager\" | \"runtime\"",
           "required": true,
           "description": null
         },
@@ -451,7 +544,10 @@
         "line": 50,
         "column": 1
       },
-      "exportPaths": ["src/nodeProjectDetector.ts", "src/projectDetector.ts"],
+      "exportPaths": [
+        "src/nodeProjectDetector.ts",
+        "src/projectDetector.ts"
+      ],
       "relatedSymbols": [],
       "signatures": [],
       "members": [
@@ -500,7 +596,10 @@
         "line": 18,
         "column": 1
       },
-      "exportPaths": ["src/nodeProjectDetector.ts", "src/projectDetector.ts"],
+      "exportPaths": [
+        "src/nodeProjectDetector.ts",
+        "src/projectDetector.ts"
+      ],
       "relatedSymbols": [],
       "signatures": [],
       "members": [
@@ -514,7 +613,7 @@
         {
           "name": "kind",
           "kind": "property",
-          "type": "\"language\" | \"framework\" | \"runtime\" | \"package-manager\" | \"build-tool\" | \"manifest\"",
+          "type": "\"build-tool\" | \"framework\" | \"language\" | \"manifest\" | \"package-manager\" | \"runtime\"",
           "required": true,
           "description": null
         },
@@ -549,8 +648,14 @@
         "line": 24,
         "column": 1
       },
-      "exportPaths": ["src/projectDetector.ts"],
-      "relatedSymbols": ["ProjectDetection", "ProjectDetectionInput", "ProjectDetectionOptions"],
+      "exportPaths": [
+        "src/projectDetector.ts"
+      ],
+      "relatedSymbols": [
+        "ProjectDetection",
+        "ProjectDetectionInput",
+        "ProjectDetectionOptions"
+      ],
       "signatures": [
         {
           "label": "(input: ProjectDetectionInput, options?: ProjectDetectionOptions) => ProjectDetection",
@@ -589,8 +694,13 @@
         "line": 32,
         "column": 1
       },
-      "exportPaths": ["src/nodeProjectDetector.ts", "src/projectDetector.ts"],
-      "relatedSymbols": ["ProjectDetection"],
+      "exportPaths": [
+        "src/nodeProjectDetector.ts",
+        "src/projectDetector.ts"
+      ],
+      "relatedSymbols": [
+        "ProjectDetection"
+      ],
       "signatures": [],
       "members": [
         {
@@ -638,7 +748,10 @@
         "line": 39,
         "column": 1
       },
-      "exportPaths": ["src/nodeProjectDetector.ts", "src/projectDetector.ts"],
+      "exportPaths": [
+        "src/nodeProjectDetector.ts",
+        "src/projectDetector.ts"
+      ],
       "relatedSymbols": [],
       "signatures": [],
       "members": [
@@ -687,8 +800,13 @@
         "line": 31,
         "column": 1
       },
-      "exportPaths": ["src/nodeProjectDetector.ts"],
-      "relatedSymbols": ["ProjectInspection", "ProjectInspectionOptions"],
+      "exportPaths": [
+        "src/nodeProjectDetector.ts"
+      ],
+      "relatedSymbols": [
+        "ProjectInspection",
+        "ProjectInspectionOptions"
+      ],
       "signatures": [
         {
           "label": "(path: string, options?: ProjectInspectionOptions) => Promise<ProjectInspection>",
@@ -727,8 +845,14 @@
         "line": 20,
         "column": 1
       },
-      "exportPaths": ["src/nodeProjectDetector.ts"],
-      "relatedSymbols": ["ProjectInspection", "ProjectInspectionOptions", "ProjectInspectionPort"],
+      "exportPaths": [
+        "src/nodeProjectDetector.ts"
+      ],
+      "relatedSymbols": [
+        "ProjectInspection",
+        "ProjectInspectionOptions",
+        "ProjectInspectionPort"
+      ],
       "signatures": [
         {
           "label": "(path: string, port: ProjectInspectionPort, options?: ProjectInspectionOptions) => Promise<ProjectInspection>",
@@ -773,7 +897,10 @@
         "line": 1,
         "column": 1
       },
-      "exportPaths": ["src/nodeProjectDetector.ts", "src/projectDetector.ts"],
+      "exportPaths": [
+        "src/nodeProjectDetector.ts",
+        "src/projectDetector.ts"
+      ],
       "relatedSymbols": [],
       "signatures": [],
       "members": [],
@@ -793,8 +920,15 @@
         "line": 57,
         "column": 1
       },
-      "exportPaths": ["src/nodeProjectDetector.ts", "src/projectDetector.ts"],
-      "relatedSymbols": ["AttributedFinding", "DetectedLanguage", "ProjectDiagnostic"],
+      "exportPaths": [
+        "src/nodeProjectDetector.ts",
+        "src/projectDetector.ts"
+      ],
+      "relatedSymbols": [
+        "AttributedFinding",
+        "DetectedLanguage",
+        "ProjectDiagnostic"
+      ],
       "signatures": [],
       "members": [
         {
@@ -856,7 +990,10 @@
         "line": 5,
         "column": 1
       },
-      "exportPaths": ["src/nodeProjectDetector.ts", "src/projectDetector.ts"],
+      "exportPaths": [
+        "src/nodeProjectDetector.ts",
+        "src/projectDetector.ts"
+      ],
       "relatedSymbols": [],
       "signatures": [],
       "members": [
@@ -933,8 +1070,13 @@
         "line": 33,
         "column": 1
       },
-      "exportPaths": ["src/nodeProjectDetector.ts", "src/projectDetector.ts"],
-      "relatedSymbols": ["ProjectDetector"],
+      "exportPaths": [
+        "src/nodeProjectDetector.ts",
+        "src/projectDetector.ts"
+      ],
+      "relatedSymbols": [
+        "ProjectDetector"
+      ],
       "signatures": [],
       "members": [
         {
@@ -961,8 +1103,14 @@
         "line": 27,
         "column": 1
       },
-      "exportPaths": ["src/nodeProjectDetector.ts", "src/projectDetector.ts"],
-      "relatedSymbols": ["DetectionFinding", "ProjectDetectionInput"],
+      "exportPaths": [
+        "src/nodeProjectDetector.ts",
+        "src/projectDetector.ts"
+      ],
+      "relatedSymbols": [
+        "DetectionFinding",
+        "ProjectDetectionInput"
+      ],
       "signatures": [],
       "members": [
         {
@@ -996,7 +1144,10 @@
         "line": 1,
         "column": 1
       },
-      "exportPaths": ["src/nodeProjectDetector.ts", "src/projectDetector.ts"],
+      "exportPaths": [
+        "src/nodeProjectDetector.ts",
+        "src/projectDetector.ts"
+      ],
       "relatedSymbols": [],
       "signatures": [],
       "members": [
@@ -1038,7 +1189,10 @@
         "line": 38,
         "column": 1
       },
-      "exportPaths": ["src/nodeProjectDetector.ts", "src/projectDetector.ts"],
+      "exportPaths": [
+        "src/nodeProjectDetector.ts",
+        "src/projectDetector.ts"
+      ],
       "relatedSymbols": [],
       "signatures": [],
       "members": [
@@ -1066,7 +1220,7 @@
         {
           "name": "severity",
           "kind": "property",
-          "type": "\"warning\" | \"error\"",
+          "type": "\"error\" | \"warning\"",
           "required": false,
           "description": null
         }
@@ -1087,7 +1241,10 @@
         "line": 46,
         "column": 1
       },
-      "exportPaths": ["src/nodeProjectDetector.ts", "src/projectDetector.ts"],
+      "exportPaths": [
+        "src/nodeProjectDetector.ts",
+        "src/projectDetector.ts"
+      ],
       "relatedSymbols": [
         "InspectedPackage",
         "InspectedWorkspace",
@@ -1176,8 +1333,13 @@
         "line": 3,
         "column": 1
       },
-      "exportPaths": ["src/nodeProjectDetector.ts", "src/projectDetector.ts"],
-      "relatedSymbols": ["ProjectDetector"],
+      "exportPaths": [
+        "src/nodeProjectDetector.ts",
+        "src/projectDetector.ts"
+      ],
+      "relatedSymbols": [
+        "ProjectDetector"
+      ],
       "signatures": [],
       "members": [
         {
@@ -1267,8 +1429,14 @@
         "line": 28,
         "column": 1
       },
-      "exportPaths": ["src/nodeProjectDetector.ts", "src/projectDetector.ts"],
-      "relatedSymbols": ["ProjectInspectionOptions", "ProjectSnapshot"],
+      "exportPaths": [
+        "src/nodeProjectDetector.ts",
+        "src/projectDetector.ts"
+      ],
+      "relatedSymbols": [
+        "ProjectInspectionOptions",
+        "ProjectSnapshot"
+      ],
       "signatures": [],
       "members": [
         {
@@ -1295,8 +1463,13 @@
         "line": 19,
         "column": 1
       },
-      "exportPaths": ["src/nodeProjectDetector.ts", "src/projectDetector.ts"],
-      "relatedSymbols": ["ProjectDiagnostic"],
+      "exportPaths": [
+        "src/nodeProjectDetector.ts",
+        "src/projectDetector.ts"
+      ],
+      "relatedSymbols": [
+        "ProjectDiagnostic"
+      ],
       "signatures": [],
       "members": [
         {
@@ -1358,7 +1531,10 @@
         "line": 3,
         "column": 1
       },
-      "exportPaths": ["src/nodeProjectDetector.ts", "src/projectDetector.ts"],
+      "exportPaths": [
+        "src/nodeProjectDetector.ts",
+        "src/projectDetector.ts"
+      ],
       "relatedSymbols": [],
       "signatures": [],
       "members": [],
@@ -1374,7 +1550,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/cli/createCliProvider.ts",
-        "line": 8,
+        "line": 9,
         "column": 1
       }
     },
@@ -1385,7 +1561,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/cli/runAsync.ts",
-        "line": 11,
+        "line": 12,
         "column": 1
       }
     },
@@ -1561,7 +1737,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/features/inspection/adapters/outbound/readSnapshotAsync.ts",
-        "line": 15,
+        "line": 17,
         "column": 1
       }
     },
@@ -1572,7 +1748,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/features/inspection/adapters/outbound/readSnapshotAsync.ts",
-        "line": 87,
+        "line": 89,
         "column": 1
       }
     },
@@ -1583,7 +1759,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/features/inspection/adapters/outbound/readSnapshotAsync.ts",
-        "line": 117,
+        "line": 119,
         "column": 1
       }
     },
@@ -1594,7 +1770,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/features/inspection/adapters/outbound/readSnapshotAsync.ts",
-        "line": 153,
+        "line": 155,
         "column": 1
       }
     },
@@ -1605,7 +1781,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/features/inspection/adapters/outbound/readSnapshotAsync.ts",
-        "line": 158,
+        "line": 160,
         "column": 1
       }
     },
@@ -1660,7 +1836,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/features/inspection/composition/inspectProjectAsync.test.ts",
-        "line": 260,
+        "line": 259,
         "column": 1
       }
     },
@@ -1693,7 +1869,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/features/inspection/domain/inspectWorkspaces.ts",
-        "line": 11,
+        "line": 13,
         "column": 1
       }
     },
@@ -1704,7 +1880,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/features/inspection/domain/inspectWorkspaces.ts",
-        "line": 28,
+        "line": 30,
         "column": 1
       }
     },
@@ -1715,7 +1891,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/features/inspection/domain/inspectWorkspaces.ts",
-        "line": 78,
+        "line": 80,
         "column": 1
       }
     },
@@ -2033,6 +2209,11 @@
         "fromPath": "src/features/inspection/composition/inspectProjectAsync.ts",
         "toPath": "src/features/inspection/application/inspectWithPortAsync.ts",
         "sourcePath": "src/features/inspection/composition/inspectProjectAsync.ts"
+      },
+      {
+        "fromPath": "src/features/inspection/composition/largeAnkhManifest.test.ts",
+        "toPath": "src/features/inspection/composition/inspectProjectAsync.ts",
+        "sourcePath": "src/features/inspection/composition/largeAnkhManifest.test.ts"
       },
       {
         "fromPath": "src/features/inspection/composition/manifestLimits.test.ts",
@@ -2486,6 +2667,54 @@
         "toSymbol": "inspectWithPortAsync",
         "callExpression": "inspectWithPortAsync",
         "sourcePath": "src/features/inspection/composition/inspectProjectAsync.ts"
+      },
+      {
+        "fromSymbol": "src/features/inspection/composition/largeAnkhManifest.test.ts",
+        "toSymbol": "test",
+        "callExpression": "test",
+        "sourcePath": "src/features/inspection/composition/largeAnkhManifest.test.ts"
+      },
+      {
+        "fromSymbol": "src/features/inspection/composition/largeAnkhManifest.test.ts",
+        "toSymbol": "mkdtemp",
+        "callExpression": "mkdtemp",
+        "sourcePath": "src/features/inspection/composition/largeAnkhManifest.test.ts"
+      },
+      {
+        "fromSymbol": "src/features/inspection/composition/largeAnkhManifest.test.ts",
+        "toSymbol": "join",
+        "callExpression": "join",
+        "sourcePath": "src/features/inspection/composition/largeAnkhManifest.test.ts"
+      },
+      {
+        "fromSymbol": "src/features/inspection/composition/largeAnkhManifest.test.ts",
+        "toSymbol": "tmpdir",
+        "callExpression": "tmpdir",
+        "sourcePath": "src/features/inspection/composition/largeAnkhManifest.test.ts"
+      },
+      {
+        "fromSymbol": "src/features/inspection/composition/largeAnkhManifest.test.ts",
+        "toSymbol": "writeFile",
+        "callExpression": "writeFile",
+        "sourcePath": "src/features/inspection/composition/largeAnkhManifest.test.ts"
+      },
+      {
+        "fromSymbol": "src/features/inspection/composition/largeAnkhManifest.test.ts",
+        "toSymbol": "inspectProjectAsync",
+        "callExpression": "inspectProjectAsync",
+        "sourcePath": "src/features/inspection/composition/largeAnkhManifest.test.ts"
+      },
+      {
+        "fromSymbol": "src/features/inspection/composition/largeAnkhManifest.test.ts",
+        "toSymbol": "expect",
+        "callExpression": "expect",
+        "sourcePath": "src/features/inspection/composition/largeAnkhManifest.test.ts"
+      },
+      {
+        "fromSymbol": "src/features/inspection/composition/largeAnkhManifest.test.ts",
+        "toSymbol": "rm",
+        "callExpression": "rm",
+        "sourcePath": "src/features/inspection/composition/largeAnkhManifest.test.ts"
       },
       {
         "fromSymbol": "src/features/inspection/composition/manifestLimits.test.ts",

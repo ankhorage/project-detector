@@ -20,6 +20,7 @@ graph LR
   module_src_features_inspection_application_inspectWithPortAsync_ts["src/features/inspection/application/inspectWithPortAsync.ts"]
   module_src_features_inspection_composition_inspectProjectAsync_test_ts["src/features/inspection/composition/inspectProjectAsync.test.ts"]
   module_src_features_inspection_composition_inspectProjectAsync_ts["src/features/inspection/composition/inspectProjectAsync.ts"]
+  module_src_features_inspection_composition_largeAnkhManifest_test_ts["src/features/inspection/composition/largeAnkhManifest.test.ts"]
   module_src_features_inspection_composition_manifestLimits_test_ts["src/features/inspection/composition/manifestLimits.test.ts"]
   module_src_features_inspection_constants_scanPolicy_ts["src/features/inspection/constants/scanPolicy.ts"]
   module_src_features_inspection_domain_hasBlockingDiagnostics_ts["src/features/inspection/domain/hasBlockingDiagnostics.ts"]
@@ -76,6 +77,7 @@ graph LR
   module_src_features_inspection_composition_inspectProjectAsync_ts --> module_src_features_inspection_adapters_outbound_readSnapshotAsync_ts
   module_src_features_inspection_composition_inspectProjectAsync_ts --> module_src_features_inspection_application_inspectWithPortAsync_ts
   module_src_features_inspection_composition_inspectProjectAsync_ts --> module_src_types_inspection_ts
+  module_src_features_inspection_composition_largeAnkhManifest_test_ts --> module_src_features_inspection_composition_inspectProjectAsync_ts
   module_src_features_inspection_composition_manifestLimits_test_ts --> module_src_nodeProjectDetector_ts
   module_src_features_inspection_domain_hasBlockingDiagnostics_ts --> module_src_types_detection_ts
   module_src_features_inspection_domain_inspectWorkspaces_ts --> module_src_features_inspection_domain_readPackageMetadata_ts
