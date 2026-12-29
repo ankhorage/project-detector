@@ -16,7 +16,7 @@ export function summarizeDetection(
   return {
     traits: new Set(
       findings
-        .filter((finding) => ['language', 'framework', 'runtime'].includes(finding.kind))
+        .filter((finding) => ['framework', 'language', 'runtime'].includes(finding.kind))
         .map((finding) => finding.value),
     ),
     languages: languageIds.map((id) => summarizeLanguage(id, findings, files)),
@@ -61,7 +61,7 @@ function detectionDiagnostics(
   managers: readonly string[],
 ): readonly ProjectDiagnostic[] {
   const nodeManagers = managers.filter((manager) =>
-    ['npm', 'pnpm', 'yarn', 'bun'].includes(manager),
+    ['bun', 'npm', 'pnpm', 'yarn'].includes(manager),
   );
   return [
     ...(findings.length === 0

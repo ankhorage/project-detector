@@ -1,8 +1,7 @@
+import { expect, test } from 'bun:test';
 import { mkdir, mkdtemp, rm, symlink, writeFile } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
-
-import { expect, test } from 'bun:test';
 
 import { inspectProjectAsync, inspectWithPortAsync } from '../../../nodeProjectDetector.js';
 
@@ -196,7 +195,7 @@ test('supports custom manifest evidence and explicit extra exclusions', async ()
           id: 'custom',
           detect: (input) =>
             input.contents?.get('project.custom') === 'custom'
-              ? [{ kind: 'framework', value: 'custom', evidence: 'project.custom', weight: 1 }]
+              ? [{ evidence: 'project.custom', kind: 'framework', value: 'custom', weight: 1 }]
               : [],
         },
       ],

@@ -11,9 +11,9 @@ export function readPackageMetadata(
   text: string | undefined,
   path: string,
 ): {
+  readonly diagnostics: readonly ProjectDiagnostic[];
   readonly input: ProjectDetectionInput;
   readonly manifest: Readonly<Record<string, unknown>>;
-  readonly diagnostics: readonly ProjectDiagnostic[];
 } {
   if (text === undefined) return { input: {}, manifest: {}, diagnostics: [] };
   try {
@@ -68,9 +68,9 @@ function invalidFields(value: Readonly<Record<string, unknown>>): readonly strin
     [
       'dependencies',
       'devDependencies',
-      'peerDependencies',
-      'optionalDependencies',
       'engines',
+      'optionalDependencies',
+      'peerDependencies',
     ].includes(name),
   );
   return [

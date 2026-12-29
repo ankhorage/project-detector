@@ -1,8 +1,10 @@
-import { areCapabilitiesEqual, isCapability } from '@ankhorage/capability';
 import { describe, expect, test } from 'bun:test';
+
+import { areCapabilitiesEqual, isCapability } from '@ankhorage/capability';
 
 import packageJson from '../../package.json' with { type: 'json' };
 import { createCliProvider } from '../cli/createCliProvider.js';
+
 import { CAPABILITIES } from './index.js';
 
 describe('Project Detector capabilities', () => {

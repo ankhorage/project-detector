@@ -84,7 +84,7 @@ test('adds new ecosystems without changing built-in implementations', () => {
     id: 'rust',
     detect: (input) =>
       input.files?.includes('Cargo.toml')
-        ? [{ kind: 'language', value: 'rust', evidence: 'Cargo.toml', weight: 3 }]
+        ? [{ evidence: 'Cargo.toml', kind: 'language', value: 'rust', weight: 3 }]
         : [],
   };
   const result = detectProject({ files: ['Cargo.toml', 'src/app.ts'] }, { detectors: [detector] });

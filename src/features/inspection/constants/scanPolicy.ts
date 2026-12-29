@@ -38,5 +38,4 @@ export const defaultManifestNames = [
   'CMakeLists.txt',
   'conanfile.txt',
   'vcpkg.json',
-  'ankh.config.json',
 ];

@@ -1,16 +1,18 @@
-import { isStringArray } from '@ankhorage/utility/array';
-import { isRecord } from '@ankhorage/utility/object';
 import { minimatch } from 'minimatch';
 import { parseDocument } from 'yaml';
 
+import { isStringArray } from '@ankhorage/utility/array';
+import { isRecord } from '@ankhorage/utility/object';
+
 import type { ProjectDiagnostic } from '../../../types/detection.js';
 import type { InspectedWorkspace, ProjectSnapshot } from '../../../types/inspection.js';
+
 import { readPackageMetadata } from './readPackageMetadata.js';
 
 /*** Resolve declared JavaScript workspace membership without guessing from folder names. */
 export function inspectWorkspaces(snapshot: ProjectSnapshot): {
-  readonly workspaces: readonly InspectedWorkspace[];
   readonly diagnostics: readonly ProjectDiagnostic[];
+  readonly workspaces: readonly InspectedWorkspace[];
 } {
   const manifests = snapshot.files.filter(
     (file) => file.endsWith('/package.json') || file === 'package.json',
@@ -30,8 +32,8 @@ function workspaceFromManifest(
   text: string,
   packages: readonly string[],
 ): {
-  readonly workspaces: readonly InspectedWorkspace[];
   readonly diagnostics: readonly ProjectDiagnostic[];
+  readonly workspaces: readonly InspectedWorkspace[];
 } {
   try {
     const patterns = readPatterns(file, text);
